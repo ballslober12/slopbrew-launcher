@@ -15,8 +15,7 @@ slopbrew is a launcher thingy that lets you run your own apps on m1appy
 
 ### 1. get the sdk
 
-go find it in the lg open source repository. idk where exactly just look around
-
+go find it in the lg open source repository
 ### 2. compile your app
 
 make your app with the sdk and compile it
@@ -66,4 +65,4 @@ this is for testing only. if you brick your device thats on you not me
 
 ---
 
-made with ai because i gave up trying to understand directfb
+made with ai because i dont know directfb
