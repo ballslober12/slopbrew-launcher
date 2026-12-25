@@ -65,4 +65,4 @@ this is for testing only. if you brick your device thats on you not me
 
 ---
 
-made with ai because i dont know directfb
+made with ai because im a dumbass that cant code 
